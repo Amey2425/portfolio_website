@@ -1,36 +1,58 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Amey Mirashi - Portfolio Website
 
-## Getting Started
+A modern, premium, developer portfolio website built using Next.js, Tailwind CSS, and Framer Motion.
 
-First, run the development server:
+## 🚀 Tech Stack
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- **Framework:** [Next.js](https://nextjs.org/) (App Router)
+- **Styling:** [Tailwind CSS](https://tailwindcss.com/)
+- **Animations:** [Framer Motion](https://www.framer.com/motion/)
+- **Icons:** [Lucide React](https://lucide.dev/)
+- **Utility Libraries:** `clsx`, `tailwind-merge`
+- **Theme:** `next-themes` (Dark / Light mode support)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 📂 Project Structure
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- `/src/app` - Next.js App Router layout, page, and global styles
+- `/src/components` - Reusable UI components (Buttons, Glassmorphism Cards, Modals)
+- `/src/sections` - Modular portfolio sections (Hero, About, Skills, Projects, etc.)
+- `/src/data/profile.json` - **Easy Editing** - Modify this file to update all portfolio content!
+- `/src/lib` - Utility functions
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🛠️ Local Development
 
-## Learn More
+1. **Install dependencies:**
+   ```bash
+   npm install
+   ```
 
-To learn more about Next.js, take a look at the following resources:
+2. **Run the development server:**
+   ```bash
+   npm run dev
+   ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+3. Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🌐 Deployment Instructions
 
-## Deploy on Vercel
+The project is ready for production. You can seamlessly deploy this to Vercel, Netlify, or GitHub Pages.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Deploying to Vercel (Recommended)
+1. Push your code to a GitHub repository.
+2. Go to [Vercel](https://vercel.com/) and sign in.
+3. Click **Add New Project** and import your repository.
+4. Leave all build settings as default (`npm run build`).
+5. Click **Deploy**. Vercel will automatically build and host your portfolio.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Deploying to Netlify
+1. Push your code to a GitHub repository.
+2. Go to [Netlify](https://www.netlify.com/) and sign in.
+3. Click **Add new site** > **Import an existing project**.
+4. Select your GitHub repo.
+5. Build command: `npm run build`
+   Publish directory: `.next`
+6. Click **Deploy site**.
+
+### Important Notes
+- Remember to replace `/Amey_Mirashi_Resume.pdf` in the `public` folder with your actual resume PDF.
+- Edit `src/data/profile.json` to swap out images, text, and project links over time.

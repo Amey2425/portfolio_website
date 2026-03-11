@@ -1,0 +1,161 @@
+{
+  "name": "Amey Mirashi",
+  "title": "Final Year Computer Engineering Student",
+  "image": "/profile.jpg",
+  "roles": [
+    "Software Developer and AI/ML Enthusiast"
+  ],
+  "about": [
+    "I am a final year Computer Engineering student at Pune Institute of Computer Technology (PICT) with a CGPA of 9.18.",
+    "I focus on building intelligent systems, scalable backend services, and full-stack applications.",
+    "My experience includes developing ML-based anomaly detection systems, predictive models, and backend architectures using Spring Boot, Flask, React, and Docker.",
+    "I recently worked as a Technology Summer Intern at Barclays, where I built an internal automation tool that significantly reduced manual effort."
+  ],
+  "skills": {
+    "Programming Languages": [
+      "C",
+      "C++",
+      "Python",
+      "Java"
+    ],
+    "Frameworks": [
+      "Spring Boot",
+      "Flask",
+      "React"
+    ],
+    "Databases": [
+      "MongoDB",
+      "MySQL"
+    ],
+    "DevOps & Monitoring": [
+      "Docker",
+      "Prometheus",
+      "Grafana"
+    ],
+    "Tools": [
+      "Git",
+      "GitHub",
+      "Postman"
+    ],
+    "Machine Learning": [
+      "Regression",
+      "Classification",
+      "Clustering",
+      "Deep Learning"
+    ]
+  },
+  "education": [
+    {
+      "institution": "Pune Institute Of Computer Technology",
+      "degree": "B.E in Computer Engineering",
+      "logo": "/pict-logo.jpg",
+      "duration": "2022 \u2013 2026",
+      "description": "Currently pursuing Bachelor of Engineering with a CGPA of 9.18. Active in various technical clubs and societies."
+    },
+    {
+      "institution": "Manere Highschool and Junior College",
+      "degree": "Higher Secondary Certificate (HSC)",
+      "duration": "2020 \u2013 2022",
+      "description": "Completed 12th grade with 87.83% marks with a focus on science and mathematics."
+    },
+    {
+      "institution": "Vyankatrao Highscool ,Ichalkaranji",
+      "degree": "Maharashtra State Board",
+      "duration": "2008 \u2013 2020",
+      "description": "School topper in 10th grade with 98.80%"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Barclays",
+      "role": "Technology Summer Intern",
+      "logo": "/barclays-logo.png",
+      "duration": "June 2025 \u2013 August 2025",
+      "responsibilities": [
+        "Developed a React + Spring Boot application to automate Excel generation for internal workflows."
+      ],
+      "impact": "Reduced manual work by 60\u201370%.",
+      "key_work": [
+        "Full stack development",
+        "API integration",
+        "Access control system integration",
+        "CI/CD deployment using GitLab pipelines"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Autonomous API Optimizer Engine",
+      "techStack": [
+        "Spring Boot",
+        "Prometheus",
+        "Grafana",
+        "Redis",
+        "Machine Learning"
+      ],
+      "description": "Self optimizing API engine that monitors performance metrics in real time and automatically tunes thread pools using ML anomaly detection.",
+      "features": [
+        "Real time monitoring",
+        "Isolation Forest anomaly detection",
+        "Automatic thread tuning",
+        "Rollback safety mechanism"
+      ],
+      "githubLink": "#",
+      "demoLink": "#"
+    },
+    {
+      "title": "Placement Portal",
+      "techStack": [
+        "Flask",
+        "MongoDB"
+      ],
+      "description": "Backend system for managing job applications and placement workflows.",
+      "features": [
+        "Student profile management",
+        "Job application system",
+        "Resume generation"
+      ],
+      "githubLink": "#"
+    },
+    {
+      "title": "Heart Disease Prediction System",
+      "techStack": [
+        "Python",
+        "Flask",
+        "Machine Learning"
+      ],
+      "description": "ML system for predicting heart disease risk using Random Forest and CNN + LSTM models.",
+      "accuracy": "95\u201396%",
+      "githubLink": "#"
+    }
+  ],
+  "achievements": [
+    {
+      "label": "DSA Problems Solved",
+      "value": "200",
+      "suffix": "+"
+    },
+    {
+      "label": "Research Paper",
+      "value": "1",
+      "suffix": " Published"
+    },
+    {
+      "label": "CGPA",
+      "value": "9.18",
+      "suffix": ""
+    },
+    {
+      "label": "ML Projects",
+      "value": "10",
+      "suffix": "+"
+    }
+  ],
+  "socials": {
+    "github": "https://github.com/Amey2425",
+    "linkedin": "https://www.linkedin.com/in/amey-mirashi-015011261?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+    "leetcode": "https://leetcode.com/u/Amey_Mirashi/",
+    "instagram": "https://www.instagram.com/amey_mirashi_/",
+    "email": "ameymirashi12@gmail.com"
+  }
+}
