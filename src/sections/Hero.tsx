@@ -95,18 +95,18 @@ export function Hero() {
                     </motion.div>
 
                     <motion.div variants={itemVariants}>
-                        <h1 className="text-5xl md:text-7xl font-bold tracking-tight mb-4">
+                        <h1 className="text-4xl sm:text-5xl md:text-7xl font-bold tracking-tight mb-4 px-2">
                             Hi, I'm <span className="text-gradient hover:scale-105 inline-block transition-transform">{profileData.name}</span>
                         </h1>
 
-                        <div className="h-[40px] md:h-[60px] overflow-hidden flex items-center justify-center">
+                        <div className="h-[70px] sm:h-[80px] overflow-hidden flex items-center justify-center w-full">
                             <motion.h2
                                 key={roleIndex}
                                 initial={{ y: 50, opacity: 0 }}
                                 animate={{ y: 0, opacity: 1 }}
                                 exit={{ y: -50, opacity: 0 }}
                                 transition={{ duration: 0.5 }}
-                                className="text-3xl md:text-5xl font-semibold text-muted-foreground"
+                                className="text-xl sm:text-3xl md:text-5xl font-semibold text-muted-foreground px-4 text-center leading-snug w-full"
                             >
                                 {profileData.roles[roleIndex]}
                             </motion.h2>
